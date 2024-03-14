@@ -1,1 +1,1 @@
-Welcome to the gear-wenxinworkshop-starter wiki!
+[https://github.com/egmsia01/wenxin-starter/blob/2.0/doc/wenxin-doc.md](https://github.com/egmsia01/wenxin-starter/blob/2.0/doc/wenxin-doc.md)
